@@ -11,9 +11,9 @@
       },
       "background": {
         "landscape": {
-          "dark": "images/rooms/landscape/Aussicht.png",
+          "dark": "images/rooms/landscape/aussicht.png",
           "light": "",
-          "splash": "images/rooms/landscape/Aussicht.png"
+          "splash": "images/rooms/landscape/aussicht.png"
         }
       }
     }
